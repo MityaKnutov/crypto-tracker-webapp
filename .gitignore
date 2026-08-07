@@ -1,0 +1,17 @@
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+venv/
+.venv/
+env/
+.env
+*.log
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+*.db-shm
+*.db-wal
